@@ -64,6 +64,7 @@ Examples:
 * Later
 * Publer
 * Planoly
+* Sofia
 * Zoho Social
 
 See:
